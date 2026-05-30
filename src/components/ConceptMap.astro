@@ -1,0 +1,206 @@
+---
+---
+
+<div class="concept-map-container">
+  <div class="concept-map">
+    <div class="concept-center">
+      <div class="center-node">
+        <h3>Wild by Cheryl Strayed</h3>
+      </div>
+    </div>
+
+    <!-- Grief & Loss -->
+    <div class="concept-branch branch-1">
+      <div class="branch-node">
+        <h4>Grief & Loss</h4>
+        <ul class="branch-details">
+          <li>Family members become distant after the loss</li>
+          <li>Cheryl's mother dies from cancer</li>
+          <li>She feels empty and hopeless</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Self-Discovery -->
+    <div class="concept-branch branch-2">
+      <div class="branch-node">
+        <h4>Self-Discovery</h4>
+        <ul class="branch-details">
+          <li>Hiking changes Cheryl completely</li>
+          <li>Becomes mentally stronger after every challenge</li>
+          <li>Discovers her true identity</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Nature & Survival -->
+    <div class="concept-branch branch-3">
+      <div class="branch-node">
+        <h4>Nature & Survival</h4>
+        <ul class="branch-details">
+          <li>Mountains, heat, cold, and isolation</li>
+          <li>Physical pain shows her resilience</li>
+          <li>Time to reflect on her life</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Healing -->
+    <div class="concept-branch branch-4">
+      <div class="branch-node">
+        <h4>Healing</h4>
+        <ul class="branch-details">
+          <li>Emotional recovery from her past</li>
+          <li>Learns to forgive herself</li>
+          <li>Symbol of personal growth</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Human Mistakes -->
+    <div class="concept-branch branch-5">
+      <div class="branch-node">
+        <h4>Human Mistakes</h4>
+        <ul class="branch-details">
+          <li>Makes many bad choices before hiking</li>
+          <li>Mistakes have consequences</li>
+          <li>Failures teach her to be stronger</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .concept-map-container {
+    width: 100%;
+    padding: 2rem 0;
+  }
+
+  .concept-map {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4/3;
+    min-height: 500px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .concept-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+  }
+
+  .center-node {
+    background: linear-gradient(135deg, #d97706, #f97316);
+    border: 3px solid #1b4332;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    width: 180px;
+    box-shadow: 0 8px 20px rgba(217, 119, 6, 0.3);
+  }
+
+  .center-node h3 {
+    color: #0f0f0f;
+    font-size: 1.2rem;
+    margin: 0;
+  }
+
+  .concept-branch {
+    position: absolute;
+    width: 180px;
+  }
+
+  .branch-1 { top: 5%; left: 50%; transform: translateX(-50%); }
+  .branch-2 { top: 25%; right: 5%; }
+  .branch-3 { bottom: 5%; right: 10%; }
+  .branch-4 { bottom: 15%; left: 5%; }
+  .branch-5 { top: 25%; left: 5%; }
+
+  .branch-node {
+    background: rgba(27, 67, 50, 0.8);
+    border: 2px solid #2d5a3d;
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+  }
+
+  .branch-node:hover {
+    transform: scale(1.05);
+    border-color: #d97706;
+    background: rgba(27, 67, 50, 0.95);
+    box-shadow: 0 8px 16px rgba(217, 119, 6, 0.2);
+  }
+
+  .branch-node h4 {
+    color: #d97706;
+    font-size: 1.1rem;
+    margin: 0 0 0.75rem 0;
+  }
+
+  .branch-details {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .branch-details li {
+    font-size: 0.85rem;
+    color: #a0a0a0;
+    line-height: 1.4;
+    margin-bottom: 0.5rem;
+  }
+
+  .branch-details li:last-child {
+    margin-bottom: 0;
+  }
+
+  /* SVG Lines (using CSS to simulate) */
+  .concept-map::before,
+  .concept-map::after {
+    content: '';
+    position: absolute;
+    background: linear-gradient(90deg, #2d5a3d, transparent);
+  }
+
+  @media (max-width: 768px) {
+    .concept-map {
+      min-height: 800px;
+      aspect-ratio: auto;
+    }
+
+    .center-node {
+      padding: 1.25rem;
+      width: 140px;
+    }
+
+    .center-node h3 {
+      font-size: 1rem;
+    }
+
+    .branch-node {
+      padding: 1rem;
+      width: 140px;
+    }
+
+    .branch-node h4 {
+      font-size: 0.95rem;
+    }
+
+    .branch-details li {
+      font-size: 0.75rem;
+    }
+
+    .branch-1 { top: 2%; left: 50%; }
+    .branch-2 { top: 35%; right: 2%; }
+    .branch-3 { bottom: 2%; right: 5%; }
+    .branch-4 { bottom: 20%; left: 2%; }
+    .branch-5 { top: 35%; left: 2%; }
+  }
+</style>

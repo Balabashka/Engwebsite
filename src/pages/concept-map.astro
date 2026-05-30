@@ -1,0 +1,213 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ConceptMap from '../components/ConceptMap.astro';
+---
+
+<Layout title="Concept Map - Wild by Cheryl Strayed">
+  <section class="concept-hero">
+    <div class="container">
+      <h1>Concept Map</h1>
+      <p class="subtitle">Understanding the Major Themes of Wild</p>
+    </div>
+  </section>
+
+  <section class="concept-content">
+    <div class="container">
+      <div class="concept-intro">
+        <h2>What Is a Concept Map?</h2>
+        <p>
+          A concept map is a visual diagram that shows the relationships between different ideas and themes. It starts with a central concept and branches outward to show connected ideas, creating a web that displays how different elements relate to each other. Concept maps are powerful tools for understanding complex texts because they help us see how themes interact and support each other.
+        </p>
+        <p>
+          In analyzing "Wild," a concept map helps us understand how Cheryl Strayed's journey is shaped by interconnected themes. By seeing these connections visually, we can better comprehend how grief leads to self-discovery, how nature challenges her, and how all these elements work together toward healing.
+        </p>
+      </div>
+
+      <div class="map-container">
+        <img src="/images/concept-map.png" alt="Concept map" style="width:100%;height:auto;border-radius:12px;border:1px solid #2d5a3d;" />
+      </div>
+
+      <div class="concept-explanation">
+        <h2>Exploring the Themes</h2>
+        
+        <div class="theme-section">
+          <h3>🖤 Grief & Loss</h3>
+          <p>
+            The foundation of Cheryl's journey is the profound grief she experiences after her mother's death. The loss of her mother is devastating—she describes herself as "a woman with a hole in her heart." This grief isn't just emotional; it affects every relationship she has. Her family becomes distant, her marriage falls apart, and she turns to destructive behaviors like drug use. The intensity of her grief is what ultimately drives her to take the Pacific Crest Trail. She cannot stay in the life where this loss lives; she has to leave everything behind and walk.
+          </p>
+        </div>
+
+        <div class="theme-section">
+          <h3>✨ Self-Discovery</h3>
+          <p>
+            As Cheryl hikes, she begins to discover who she is beneath the pain. The trail forces her to confront herself with no distractions, no people to blame, no substances to numb the feelings. With every mile, she becomes stronger—not just physically, but emotionally and mentally. She learns that she is capable of more than she thought. The person who started the hike, broken and unsure, is not the same person who finishes it. The trail helps her uncover her true identity and her inner strength.
+          </p>
+        </div>
+
+        <div class="theme-section">
+          <h3>🏔️ Nature & Survival</h3>
+          <p>
+            The physical challenges of the Pacific Crest Trail are immense. Cheryl faces extreme heat, freezing cold, dangerous wildlife, difficult terrain, and complete isolation. Her body aches, her feet blister, and she often feels exhausted. Yet these physical trials mirror her emotional journey. The wilderness doesn't offer comfort or easy answers—it demands that she survive, adapt, and persevere. Being alone in nature gives her time to reflect on her life and her past. The natural world becomes both her greatest teacher and her greatest challenge.
+          </p>
+        </div>
+
+        <div class="theme-section">
+          <h3>💚 Healing</h3>
+          <p>
+            Ultimately, the journey along the Pacific Crest Trail is a path toward healing. Through the combination of grief, self-discovery, and nature, Cheryl begins to heal. She learns to forgive herself for the mistakes she made—for the drug use, for the infidelity, for the ways she hurt the people she loved. She comes to accept her mother's death, not by forgetting it, but by integrating it into who she is. The trail becomes a symbol of personal transformation and growth. By the end, she is not someone who has forgotten her pain, but someone who has learned to live with it and grow from it.
+          </p>
+        </div>
+
+        <div class="theme-section">
+          <h3>⚡ Human Mistakes</h3>
+          <p>
+            Before her hike, Cheryl made many poor choices. She used drugs, was unfaithful in her relationships, and made decisions that hurt people she cared about. But her journey teaches her an important lesson: mistakes are not final judgments on who we are. They are opportunities to learn and grow. She comes to understand that her failures were part of her path to becoming stronger. The hike itself is a recognition of her mistakes and an attempt to move beyond them. Through facing what she has done, she becomes capable of forgiving herself and moving forward.
+          </p>
+        </div>
+
+        <div class="interconnections">
+          <h3>How These Themes Connect</h3>
+          <p>
+            The power of "Wild" comes from how these themes are intertwined. Grief leads to the journey, which leads to self-discovery and survival in nature, which ultimately leads to healing. But it's not a simple linear path. Throughout the journey, Cheryl must accept her human mistakes and learn from them. The themes circle back and reinforce each other, creating a complete picture of transformation.
+          </p>
+          <p>
+            This is what makes concept maps so valuable—they help us see that understanding a complex text like "Wild" isn't about isolating one theme. It's about recognizing how all the themes work together to create meaning. Cheryl's story is powerful precisely because it shows how grief, self-discovery, nature, healing, and acceptance of human imperfection are all essential parts of her journey.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .concept-hero {
+    background: linear-gradient(135deg, rgba(15, 40, 24, 0.8) 0%, rgba(27, 67, 50, 0.8) 100%);
+    padding: 4rem 0;
+    text-align: center;
+    border-bottom: 2px solid #2d5a3d;
+  }
+
+  .concept-hero h1 {
+    color: #d97706;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .subtitle {
+    font-size: 1.3rem;
+    color: #e8d5c4;
+    font-weight: 300;
+  }
+
+  .concept-content {
+    padding: 4rem 0;
+  }
+
+  .concept-intro {
+    margin-bottom: 4rem;
+    text-align: center;
+  }
+
+  .concept-intro h2 {
+    color: #d97706;
+    margin-bottom: 1.5rem;
+  }
+
+  .concept-intro p {
+    color: #a0a0a0;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .map-container {
+    margin: 4rem 0;
+    padding: 2rem;
+    background: rgba(27, 67, 50, 0.4);
+    border-radius: 12px;
+    border: 1px solid #2d5a3d;
+  }
+
+  .concept-explanation {
+    margin-top: 4rem;
+  }
+
+  .concept-explanation h2 {
+    color: #d97706;
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  .theme-section {
+    background: rgba(27, 67, 50, 0.6);
+    border-left: 4px solid #d97706;
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+  }
+
+  .theme-section:hover {
+    background: rgba(27, 67, 50, 0.8);
+    transform: translateX(8px);
+  }
+
+  .theme-section h3 {
+    color: #d97706;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .theme-section p {
+    color: #a0a0a0;
+    line-height: 1.8;
+    font-size: 0.95rem;
+  }
+
+  .interconnections {
+    background: rgba(217, 119, 6, 0.1);
+    border: 2px solid #d97706;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-top: 3rem;
+  }
+
+  .interconnections h3 {
+    color: #d97706;
+    margin-bottom: 1rem;
+  }
+
+  .interconnections p {
+    color: #a0a0a0;
+    line-height: 1.8;
+    font-size: 0.95rem;
+  }
+
+  .interconnections p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    .concept-hero h1 {
+      font-size: 2rem;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+    }
+
+    .theme-section {
+      padding: 1.5rem;
+    }
+
+    .theme-section h3 {
+      font-size: 1.2rem;
+    }
+
+    .interconnections {
+      padding: 1.5rem;
+    }
+  }
+</style>

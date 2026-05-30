@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87ceeb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0f6ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="mountainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a7c59;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5a3d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky -->
+  <rect width="800" height="400" fill="url(#skyGrad)"/>
+  
+  <!-- Mountains -->
+  <polygon points="0,400 200,200 400,350 600,150 800,350 800,600 0,600" fill="url(#mountainGrad)"/>
+  
+  <!-- Trail path -->
+  <path d="M100,500 Q200,450 300,480 T500,420 T700,480" stroke="#d97706" stroke-width="8" fill="none" opacity="0.7"/>
+  
+  <!-- Trail markers -->
+  <circle cx="100" cy="500" r="6" fill="#f97316"/>
+  <circle cx="300" cy="480" r="6" fill="#f97316"/>
+  <circle cx="500" cy="420" r="6" fill="#f97316"/>
+  <circle cx="700" cy="480" r="6" fill="#f97316"/>
+  
+  <!-- Trees -->
+  <polygon points="150,380 140,410 160,410" fill="#1b4332"/>
+  <polygon points="650,280 640,310 660,310" fill="#1b4332"/>
+  <polygon points="350,350 340,380 360,380" fill="#1b4332"/>
+  
+  <!-- Text -->
+  <text x="400" y="550" font-size="24" font-weight="bold" fill="#d97706" text-anchor="middle" opacity="0.8">Pacific Crest Trail</text>
+</svg>

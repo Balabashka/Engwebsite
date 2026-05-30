@@ -1,0 +1,202 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import BlogCard from '../components/BlogCard.astro';
+import ThemeCard from '../components/ThemeCard.astro';
+
+const thesis = "From a postcolonial point of view, Wild: From Lost to Found on the Pacific Crest Trail shows how Cheryl Strayed's journey on the Pacific Crest Trail reflects a modern kind of 'exploration' that connects to colonial ideas of discovering and claiming land, while also revealing the tension between her personal healing and the often ignored Indigenous histories of those places.";
+
+const themes = [
+  'Grief & Loss',
+  'Self-Discovery',
+  'Nature & Survival',
+  'Healing',
+  'Human Mistakes'
+];
+
+const blogs = [
+  {
+    title: 'Which Literary Theory Best Reveals on "Wild" by Cheryl Strayed',
+    theory: 'Postcolonial Literary Theory',
+    description: 'A postcolonial reading focusing on land, history, and Indigenous perspectives.',
+    link: '/blogs/which-theory/',
+    readingTime: '6 min read'
+  },
+  {
+    title: 'Archetypal Reflection and Portfolio Plan for Wild',
+    theory: 'Archetypal Literary Theory',
+    description: 'How Cheryl\'s hike follows a universal rebirth pattern found in myths and traditional stories across cultures.',
+    link: '/blogs/archetypal-theory/',
+    readingTime: '7 min read'
+  },
+  {
+    title: 'Wild — Applying Feminist Literary Theory',
+    theory: 'Feminist Literary Theory',
+    description: 'Examining how gender expectations, independence, and societal treatment shape Cheryl\'s journey on the Pacific Crest Trail.',
+    link: '/blogs/feminist-theory/',
+    readingTime: '5 min read'
+  },
+  {
+    title: 'Wild — First Third Book Review',
+    theory: 'Reader Response',
+    description: 'My personal review of the first third of Wild, exploring themes of fear, grief, and emotional survival.',
+    link: '/blogs/theory-reflection/',
+    readingTime: '6 min read'
+  }
+];
+---
+
+<Layout title="Wild - Literary Analysis Portfolio">
+  <Hero 
+    title="Wild"
+    subtitle="by Cheryl Strayed"
+    student="Khrystyna Hvozdetska"
+    thesis={thesis}
+  />
+
+  <!-- How I Plan to Explore This Book Section -->
+  <section class="exploration-section">
+    <div class="container">
+      <h2 class="text-center">How I Plan to Explore This Book</h2>
+      <p class="section-intro">
+        This portfolio uses multiple approaches to deeply analyze Cheryl Strayed's "Wild: From Lost to Found on the Pacific Crest Trail". Through blog posts, literary theory, concept mapping, and reflection, I examine the themes of grief, self-discovery, and healing that define her journey.
+      </p>
+      <p class="section-intro">
+        I chose Wild by Cheryl Strayed because I think it is a very good book. I watched some reviews on Goodreads and it seemed really interesting. The story has a lot of themes I can explore, like strength, independence. I also think it will be meaningful!
+      </p>
+      
+      
+      <div class="exploration-methods">
+        <div class="method-card">
+          <h3>Blog Posts</h3>
+          <p>Personal reflections using different literary theories to analyze the text and connect it to my own experiences.</p>
+        </div>
+        <div class="method-card">
+          <h3>Literary Theory</h3>
+          <p>Three different theoretical lenses (Archetypal, Feminist, and Postcolonial) to understand the book's meanings.</p>
+        </div>
+        <div class="method-card">
+          <h3>Concept Map</h3>
+          <p>A visual representation showing how major themes in Wild are connected and influence Cheryl's transformation.</p>
+        </div>
+        <div class="method-card">
+          <h3>Critical Reflection</h3>
+          <p>Deep thinking about what each theory reveals about the text and how they compare in their insights.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Themes section removed per request -->
+
+  <!-- Blog Posts Section -->
+  <section class="blogs-section" id="blogs">
+    <div class="container">
+      <h2 class="text-center">Blog Posts</h2>
+      <div class="blogs-grid">
+        {blogs.map(blog => (
+          <BlogCard
+            title={blog.title}
+            theory={blog.theory}
+            description={blog.description}
+            link={blog.link}
+            readingTime={blog.readingTime}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .exploration-section {
+    background: rgba(27, 67, 50, 0.5);
+    border-top: 2px solid #2d5a3d;
+    border-bottom: 2px solid #2d5a3d;
+  }
+
+  .section-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    font-size: 1.1rem;
+    color: #e8d5c4;
+    line-height: 1.8;
+  }
+
+  .exploration-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .method-card {
+    background: rgba(15, 40, 24, 0.6);
+    border: 1px solid #2d5a3d;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  .method-card:hover {
+    border-color: #d97706;
+    background: rgba(27, 67, 50, 0.7);
+    transform: translateY(-4px);
+  }
+
+  .method-card h3 {
+    color: #d97706;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .method-card p {
+    color: #a0a0a0;
+    font-size: 0.95rem;
+  }
+
+  .themes-section {
+    background: transparent;
+  }
+
+  .themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .blogs-section {
+    background: rgba(27, 67, 50, 0.3);
+    border-top: 2px solid #2d5a3d;
+  }
+
+  .blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .text-center {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  @media (max-width: 768px) {
+    .exploration-methods {
+      grid-template-columns: 1fr;
+    }
+
+    .themes-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .blogs-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .method-card h3 {
+      font-size: 1.1rem;
+    }
+  }
+</style>

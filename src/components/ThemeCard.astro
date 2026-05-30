@@ -1,0 +1,64 @@
+---
+interface Props {
+  theme: string;
+}
+
+const { theme } = Astro.props;
+---
+
+<div class="theme-card">
+  <h3>{theme}</h3>
+</div>
+
+<style>
+  .theme-card {
+    background: rgba(27, 67, 50, 0.7);
+    border: 2px solid #2d5a3d;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .theme-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(217, 119, 6, 0.2), transparent);
+    transition: left 0.3s ease;
+  }
+
+  .theme-card:hover {
+    transform: translateY(-8px);
+    border-color: #d97706;
+    background: rgba(27, 67, 50, 0.9);
+    box-shadow: 0 16px 32px rgba(217, 119, 6, 0.2);
+  }
+
+  .theme-card:hover::before {
+    left: 100%;
+  }
+
+  .theme-card h3 {
+    color: #d97706;
+    font-size: 1.5rem;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  @media (max-width: 768px) {
+    .theme-card {
+      padding: 1.5rem;
+    }
+
+    .theme-card h3 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
